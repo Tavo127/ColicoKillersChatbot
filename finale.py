@@ -128,7 +128,7 @@ def comparar(pregunta):
     for i, d in enumerate(docs):
         contexto += f"\n\n========== Fragmento {i+1} ==========\n"
         contexto += d.page_content[:1200]
-    return (respuesta_simple, respuesta_rag, contexto)
+    return (respuesta_simple, "##### Gemma CON RAG\n\n" + respuesta_rag, contexto)
 #endregion
 
 #region Interfaz
@@ -139,7 +139,7 @@ with gr.Blocks() as demo:
     pregunta = gr.Textbox(label="Pregunta", placeholder="Ej: ¿Qué carreras ofrece el ITT?", lines=2)
     boton = gr.Button("Consultar")
     salida1 = gr.Textbox(label="Gemma SIN RAG", lines=10)
-    salida2 = gr.Markdown(label="Gemma CON RAG")
+    salida2 = gr.Markdown(value="##### Gemma CON RAG", container=True)
     salida3 = gr.Textbox(label="Fragmentos recuperados", lines=18)
     boton.click(fn=comparar, inputs=pregunta, outputs=[salida1, salida2, salida3])
 #endregion

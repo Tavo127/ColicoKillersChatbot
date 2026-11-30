@@ -110,6 +110,10 @@ Documentos de inscripción:
 - Coordinación de Lenguas Extranjeras (requisito de inglés): Edificio UVP, planta baja. Correo: cle_tepic@tepic.tecnm.mx. Ext. 326.
 - Vinculación (servicio social, residencias, bolsa de trabajo, egresados): correos gtvinculacion@ittepic.edu.mx y siv@ittepic.edu.mx. Ext. 323 y 324. Su ubicación no está disponible en esta base; pedir informes al teléfono general o en Servicios Escolares.
 - Centro de Cómputo: Edificio AD, planta baja.
+- Credencial de estudiante: Edificio AD (edificio Administrativo).
+
+## Credencial de estudiante
+Para sacar la credencial de estudiante hay que acudir al Edificio AD (edificio Administrativo), que está en la zona sur del campus, cerca de la entrada principal por la Av. Tecnológico.
 
 ## Información que no está disponible en esta base
 Si preguntan por alguno de estos temas, el asistente debe decir que no cuenta con ese dato y remitir a Informes (311 211 9400, ext. 212, o ofertaeducativa@ittepic.edu.mx) y a los avisos en https://www.tepic.tecnm.mx/aspirantes:
@@ -152,6 +156,7 @@ Si preguntan por alguno de estos temas, el asistente debe decir que no cuenta co
 - ¿A quién le pregunto si no sé qué carrera elegir? Puede escribir a la coordinación de la carrera que le interesa o a Informes, y revisar la página oficial de cada carrera.
 - ¿Hay becas? La beca de alimentos da 1 plato de comida al día por 6 pesos y se solicita en el Consejo Estudiantil.
 - ¿Puedo hacer deporte o actividades culturales? Sí, en Extraescolares (Edificio EE): teatro, danza, taller de lectura y redacción, Banda de Guerra y deportes.
+- ¿Dónde saco mi credencial de estudiante? En el Edificio AD (edificio Administrativo), en la zona sur del campus.
 
 ## Glosario
 - NEXO: portal del ITT donde se hacen todos los trámites (https://nexo.tepic.tecnm.mx/).
